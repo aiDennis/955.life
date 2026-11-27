@@ -11,6 +11,15 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    date: '2026-11-19',
+    titleZh: 'Adecco 全球调查：36 国 4.05 万员工参与下，AI 融入工作流而非单纯部署，才能带来持久绩效与更轻松的职场',
+    titleEn: 'Adecco global survey of 40,500 workers in 36 countries: AI creates lasting performance only when it is woven into workflows, not merely deployed',
+    descZh: '2026 年 11 月 19 日，The Adecco Group 发布第七版《Global Workforce of the Future》年度报告，基于对 36 个国家 40,500 名员工的调查。结果显示，AI 正快速普及：74% 的员工在工作中使用 AI 智能体，高于 2025 年的 64%；重塑工作的五大主要影响因素中有四项与技术相关。但仅部署 AI 并不必然创造价值——把 AI 充分融入业务流程的员工，每天节省的时间比融入程度低的用户多 20%，更倾向把时间投入更高价值的工作，因使用 AI 工具而不堪重负的可能性仅为后者的七分之一。CEO Denis Machuel 表示，下一阶段的关键不在部署更多工具，而在于让人与技术更有效协同：员工参与工作方式重塑、获得培训与明确指引，而非被动接受变革。报告主题为"People-powered performance: How to unlock happiness in the hybrid workforce"，强调以人为本的领导力与员工参与是幸福职场与可持续绩效的前提。',
+    descEn: "On 19 Nov 2026 The Adecco Group published the seventh edition of its Global Workforce of the Future report, based on a survey of 40,500 employees across 36 countries. AI is spreading fast: 74 percent of employees now use AI agents at work, up from 64 percent in 2025, and four of the five biggest forces reshaping work are technological. Yet merely deploying AI does not guarantee value. Employees whose AI is deeply integrated into business processes save 20 percent more time per day than light users, are more likely to redirect that time to higher-value work, and are only one-seventh as likely to feel overwhelmed by AI tools. CEO Denis Machuel said the next phase is not about deploying more tools but about people and technology working together effectively: employees should take part in reshaping how work is done, with training and clear guidance, rather than passively receiving change. Themed 'People-powered performance: How to unlock happiness in the hybrid workforce', the report argues that human-centric leadership and employee participation are prerequisites for a happy workplace and sustainable performance.",
+    sourceKey: 'reports',
+    tagKey: 'flex',
+  },
+  {
     date: '2026-11-24',
     titleZh: '2026 年治理欠薪冬季行动动员部署：重点攻坚清存量、源头预防控增量，全国 11 月 1 日起实施至 2027 年春节前',
     titleEn: "China's 2026 winter campaign against wage arrears kicks off: clear the backlog, prevent new arrears, until Spring Festival 2027",
