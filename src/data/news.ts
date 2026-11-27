@@ -11,6 +11,15 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    date: '2026-11-24',
+    titleZh: '2026 年治理欠薪冬季行动动员部署：重点攻坚清存量、源头预防控增量，全国 11 月 1 日起实施至 2027 年春节前',
+    titleEn: "China's 2026 winter campaign against wage arrears kicks off: clear the backlog, prevent new arrears, until Spring Festival 2027",
+    descZh: '2026 年 11 月 24 日，人民日报报道，国务院就业促进和劳动保护工作领导小组办公室近日召开 2026 年治理欠薪冬季行动动员部署视频会。会议提出"重点攻坚清存量、源头预防控增量、宽严相济强震慑、守牢底线防风险"的工作思路，要求织密预警排查网络、畅通欠薪反映渠道，搭建"一站式"快查快处通道，严格落实工资支付保障制度，对查实的欠薪线索倒查追责、压实总包单位工资支付责任，并畅通行刑衔接通道，保持对恶意欠薪的高压态势。本轮行动自 2026 年 11 月 1 日至 2027 年春节前在全国开展，聚焦工程建设领域特别是政府项目、国企项目。各地已陆续部署：天津、陕西、南宁等印发通知明确行动方案，辽宁 11 月 19 日召开全省动员部署视频会，均要求查实欠薪案件在 2027 年春节前实质性化解、动态清零，并对短期难以追回的欠薪启用应急周转金或工资保证金先行垫付。',
+    descEn: "People's Daily reported on 24 Nov 2026 that the State Council's employment promotion and labour protection leading group office recently convened a video conference to launch the 2026 winter campaign against wage arrears. The campaign follows the approach of clearing the backlog through focused enforcement, preventing new arrears at the source, deterring with calibrated severity and holding the risk line. It calls for denser early-warning checks, open complaint channels, one-stop fast-track handling, strict wage-payment safeguards, retroactive accountability for verified arrears that presses general contractors' payment duties, and unimpeded criminal-law referral for malicious non-payment. The campaign runs nationally from 1 Nov 2026 until before the 2027 Spring Festival, focusing on construction and especially government and state-owned projects. Localities have followed: Tianjin, Shaanxi and Nanning published implementation notices, and Liaoning held its provincial mobilisation meeting on 19 Nov, all requiring verified arrears cases to be substantively resolved and cleared before the 2027 Spring Festival, with emergency funds or wage deposits used to advance pay where recovery lags.",
+    sourceKey: 'gov',
+    tagKey: 'policy',
+  },
+  {
     date: '2026-11-11',
     titleZh: '新华社：多地最低工资标准上调，全国各省第一档月最低工资均已超 2000 元',
     titleEn: 'Xinhua: provinces raise minimum wages, every top-tier monthly rate now above 2,000 yuan',
