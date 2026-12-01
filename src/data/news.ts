@@ -11,6 +11,25 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    date: '2026-11-29',
+    titleZh: '最高检、司法部、人社部、全国总工会联合印发治理欠薪会议纪要：常态化协同、支持农民工起诉、行刑双向衔接',
+    titleEn: "China's top procuratorate, justice ministry, human resources ministry and trade union federation jointly issue a wage-arrears coordination memorandum",
+    descZh: '2026 年 11 月 28 日正义网首发、11 月 29 日法治日报报道，最高人民检察院、司法部、人力资源和社会保障部、中华全国总工会近日联合印发《治理欠薪、维护劳动者合法权益座谈会会议纪要》。会议纪要要求在国务院就业促进和劳动保护工作领导小组工作框架下进一步扩大协作配合的广度和深度：建立常态化沟通联络机制，定期召开协调联络会议，通报工作情况、分析欠薪形势、研判风险隐患，实现信息互通与数据共享；坚持和发展新时代“枫桥经验”，把非诉讼纠纷解决机制挺在前面，努力将矛盾纠纷化解在基层、化解在萌芽状态；检察机关要依法稳慎推进支持农民工起诉工作，做好行刑双向衔接，构建分工明确、高效顺畅的行政执法与刑事司法联动体系；同时深入开展普法宣传，引导群众理性维权，督促用人单位按时支付劳动报酬。该纪要与同期部署的 2026 年治理欠薪冬季行动形成“大治欠”协同格局。',
+    descEn: "First reported by JCRB.com on 28 Nov 2026 and by Legal Daily on 29 Nov, China's Supreme People's Procuratorate, Ministry of Justice, Ministry of Human Resources and Social Security and the All-China Federation of Trade Unions have jointly issued a memorandum from their symposium on tackling wage arrears and protecting workers' rights. Under the State Council's employment promotion and labour protection leading group, the four bodies will deepen coordination: a standing liaison mechanism with regular meetings to share arrears data and assess risks, the 'Fengqiao experience' of resolving disputes through non-litigation means at the grassroots before they escalate, prudent prosecutorial support for migrant workers' lawsuits, two-way administrative-criminal referral, and public legal education urging employers to pay on time. The memorandum complements the 2026 winter campaign against wage arrears launched in the same window.",
+    sourceKey: 'gov',
+    tagKey: 'policy',
+  },
+  {
+    date: '2026-11-27',
+    titleZh: '最高法发布人民法院治理欠薪典型案例：恶意欠薪从严惩处，农民工工资债权优先受偿',
+    titleEn: "China's top court publishes wage-arrears model cases: harsh punishment for malicious non-payment, migrant workers' wage claims paid first",
+    descZh: '2026 年 11 月 27 日，最高人民法院发布 6 个人民法院治理欠薪典型案例（新华社 11 月 27 日报道）。案例特点：一是贯彻宽严相济刑事政策，雷某拒不支付劳动报酬案中对以逃匿方法逃避支付、一审宣判前仍不履行支付义务者判处有期徒刑十一个月并处罚金，朱某案中对坦白、认罪认罚且一审宣判前足额支付者依法适用缓刑；二是明晰农民工工资优先保障等裁判规则，在魏某代位权纠纷案中准许 86 名农民工参加已启动的代位权诉讼并明确农民工工资债权清偿顺位优先于普通债权；三是回应新业态与超龄劳动者权益，判令被挂靠单位共同承担网络直播行业新就业形态劳动者工资，明确超龄劳动者正常提供劳动的工资不得低于当地最低工资标准；四是聚焦执破衔接，张某等 271 名劳动者执行案中依托执行管理人在春节前兑付工资、后续破产程序中 1250 万元经济补偿债权全部清偿。',
+    descEn: "On 27 Nov 2026 China's Supreme People's Court published six model cases on tackling wage arrears (Xinhua, 27 Nov). Highlights: calibrated severity in criminal cases — in Lei's case a builder who absconded with settlement funds owed to 31 migrant workers and still refused to pay before the first-instance verdict got eleven months' imprisonment plus a fine, while Zhu, who confessed and paid in full before the verdict, received a suspended sentence; adjudication rules giving migrant workers' wage claims priority over ordinary claims, letting 86 workers join an ongoing subrogation suit over construction payments; protection for new-employment-form workers (the affiliated company held jointly liable for a livestream-industry worker's wages) and older workers (pay for those past retirement age must not fall below the local minimum wage); and enforcement-bankruptcy coordination, where 271 workers at a tech firm were paid before Spring Festival through an enforcement administrator and a 12.5-million-yuan severance claim was fully satisfied in bankruptcy.",
+    sourceKey: 'gov',
+    tagKey: 'policy',
+  },
+
+  {
     date: '2026-11-19',
     titleZh: 'Adecco 全球调查：36 国 4.05 万员工参与下，AI 融入工作流而非单纯部署，才能带来持久绩效与更轻松的职场',
     titleEn: 'Adecco global survey of 40,500 workers in 36 countries: AI creates lasting performance only when it is woven into workflows, not merely deployed',
