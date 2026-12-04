@@ -11,6 +11,33 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    date: '2026-12-01',
+    titleZh: '重庆最低工资新标准 12 月 1 日起执行：两档分别上调至 2500 元、2360 元，覆盖新就业形态与超龄劳动者',
+    titleEn: "Chongqing's new minimum wage takes effect on 1 Dec: top tier 2,500 yuan, covering gig and older workers",
+    descZh: '重庆市人力资源和社会保障局发布《关于发布重庆市最低工资标准的通知》（渝人社发〔2026〕32号），自 2026 年 12 月 1 日起执行。两江新区、万州区等 27 个区县执行第一档：全日制月最低工资 2500 元，非全日制小时最低工资 25 元；城口、丰都等 14 个县执行第二档：2360 元/月、24 元/小时。适用范围明确包括企业、个体经济组织、民办非企业单位及国家机关、事业单位、社会团体中建立劳动关系的劳动者，并将不完全符合确立劳动关系情形的新就业形态劳动者与提供正常劳动的超龄劳动者一并纳入保障。最低工资不包含加班工资、特殊环境津贴与法定福利待遇。',
+    descEn: "Chongqing's human resources and social security bureau published its new minimum wage notice (Yu Ren She Fa [2026] No. 32), effective 1 Dec 2026. Twenty-seven districts including Liangjiang New Area and Wanzhou apply the top tier of 2,500 yuan per month for full-time work and 25 yuan per hour for part-time; fourteen counties including Chengkou and Fengdu apply 2,360 yuan and 24 yuan. The scope covers employees of enterprises, individual economic organisations, private non-enterprise units, government agencies, institutions and social organisations, and explicitly extends to gig workers in non-standard employment relationships and older workers who provide normal labour. Overtime pay, special-condition allowances and statutory welfare benefits are excluded from the floor.",
+    sourceKey: 'gov',
+    tagKey: 'policy',
+  },
+  {
+    date: '2026-11-25',
+    titleZh: '重庆 11 部门新规：政府项目农民工工资试点由建设单位直发，人工费单列预算、开工预拨，数字人民币智能合约防截留',
+    titleEn: "Chongqing's 11 departments let government projects pay migrant workers directly, with ring-fenced labour budgets and digital-yuan smart contracts",
+    descZh: '2026 年 11 月 25 日新华社报道（记者黄兴），重庆市人力社保局、市发展改革委等 11 个部门近日联合印发《关于加强政府项目国企项目农民工工资支付管理的通知》。核心制度：一是人工费单列——政府项目、国企项目以建筑安装工程费用预算为基数测算人工费总额并在招标文件中单列，总包单位按月单独申请，未单独申请的可不予拨付工程进度款；二是开工预拨——开工前建设单位按不低于 1 个月平均人工费的标准预拨至农民工工资专用账户；三是建设单位代发试点——政府项目农民工工资不再经过总包、分包等中间环节，建设单位在施工合同签订后 1 个月内开设工资专户，此后每月直接发放至农民工本人银行卡；四是约束机制——未按规定拨付人工费的项目，资金监管部门可暂停后续建设资金拨付，并鼓励探索数字人民币智能合约实现工资定向发放。第一财经 11 月 29 日快评认为，该规取消中间环节、明确资金来源与发放时间，是 2020 年《保障农民工工资支付条例》基础上的细节深化，与全国治理欠薪冬季行动的"源头预防控增量"思路一致。',
+    descEn: "Xinhua reported on 25 Nov 2026 (reporter Huang Xing) that Chongqing's human resources bureau, development and reform commission and nine other departments had jointly issued a notice on migrant-worker wage payment in government and state-owned projects. Four mechanisms: labour costs listed separately in bidding documents and claimed monthly by the general contractor, with progress payments withheld if not claimed separately; an advance of at least one month of average labour cost into a dedicated wage account before construction starts; a pilot in which government projects pay migrant workers directly — the employer opens a wage account within one month of contract signing and transfers wages monthly to workers' own bank cards, bypassing contractors and subcontractors; and enforcement levers, letting fund supervisors pause disbursements to projects that fail to advance labour costs, plus pilot use of digital-yuan smart contracts for wage-only payment. A 29 Nov Yicai commentary called the rules a deepening of the 2020 wage-payment regulation, in line with the national winter campaign's focus on preventing arrears at the source.",
+    sourceKey: 'gov',
+    tagKey: 'policy',
+  },
+  {
+    date: '2026-10-16',
+    titleZh: '巴西宪法修正案 141/2026：周工时上限 44 降至 40 小时、终结 6x1 排班、每周两天带薪休息，12 月 16 日起实施第一阶段',
+    titleEn: "Brazil's Constitutional Amendment 141/2026: workweek cap cut from 44 to 40 hours, 6x1 schedules ended, two paid rest days weekly — first phase from 16 Dec",
+    descZh: '2026 年 10 月 14 日巴西联邦参议院以 75 票对 1 票两轮表决通过 PEC 221/2019，10 月 16 日颁布为第 141/2026 号宪法修正案。要点：周工时上限分阶段从 44 小时降至 40 小时（每日 8 小时上限不变、不得降低薪酬）；终结"做六休一"（6x1）排班，保障每周两天带薪休息，其中一天原则上为周日；发布两个月后即 2026 年 12 月 16 日起先降至 42 小时并落实两天休息、与修正案抵触的集体协议条款同时失效，再经 12 个月过渡于 2027 年 12 月 16 日降至 40 小时。拥有大学学历且月薪不低于社保缴费上限 2.5 倍（2026 年为 8475.55 雷亚尔）的雇员不适用宪法工时与工时记录条款（集体协议另有约定除外）。此前 5 月 27 日众议院已通过同一文本。这是全球范围内近年来最大规模的法定工时缩减之一，被视为对 955/WLB 议题的重要国际参照。',
+    descEn: "Brazil's Federal Senate passed PEC 221/2019 by 75 votes to 1 in two rounds on 14 Oct 2026, promulgated as Constitutional Amendment No. 141/2026 on 16 Oct. The weekly hour cap falls from 44 to 40 in stages (the 8-hour daily cap stays, with no pay cut); the 6x1 schedule — six days on, one off — is abolished in favour of two paid weekly rest days, one preferably Sunday. Two months after publication, on 16 Dec 2026, the cap drops to 42 hours, the two rest days take effect and incompatible collective-bargaining clauses lapse; after a further twelve months, on 16 Dec 2027, the 40-hour cap applies. University graduates earning at least 2.5 times the social-security contribution cap (BRL 8,475.55 in 2026) are exempt from the constitutional hours and time-recording rules unless a collective agreement says otherwise. The Chamber of Deputies had approved the same text on 27 May. It is one of the largest statutory work-hour reductions worldwide in recent years and a key international reference for the 955/WLB debate.",
+    sourceKey: 'reports',
+    tagKey: 'policy',
+  },
+  {
     date: '2026-11-29',
     titleZh: '最高检、司法部、人社部、全国总工会联合印发治理欠薪会议纪要：常态化协同、支持农民工起诉、行刑双向衔接',
     titleEn: "China's top procuratorate, justice ministry, human resources ministry and trade union federation jointly issue a wage-arrears coordination memorandum",
