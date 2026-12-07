@@ -132,7 +132,7 @@ const jsonLd = JSON.stringify(schemas);
     </div>
 
     {
-      entry.data.faq?.length > 0 && (
+      entry.data.faq && entry.data.faq.length > 0 && (
         <>
           <hr class="my-10" style="border-color: var(--line);" />
           <h2 class="text-xl font-extrabold mb-5">{p('faq_t')}</h2>
