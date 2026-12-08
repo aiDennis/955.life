@@ -11,6 +11,33 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    date: '2026-12-07',
+    titleZh: '墨西哥宣布 2027 年最低工资上调 10.5% 至月均 10588.65 比索，同步启动周工时 48 降至 46 小时',
+    titleEn: "Mexico announces 10.5% minimum-wage hike for 2027 alongside first cut in workweek from 48 to 46 hours",
+    descZh: '2026 年 12 月 7 日，墨西哥总统辛鲍姆在每日记者会上宣布，全国最低工资委员会（CONASAMI）已就 2027 年最低工资达成一致，自 2027 年 1 月 1 日起全国一般地区最低工资上调 10.5%，由每日 315.04 比索升至 348.12 比索（折合月薪约 10588.65 比索、约 534 美元），首次可负担两个以上基本生活消费篮子；北部美墨边境自由区同步上调 5% 至每日 462.91 比索（月均约 14080 比索、约 710 美元），覆盖 61 个职业最低工资标准，直接惠及约 740 万名劳动者。路透社与半岛电视台报道指出，这是墨西哥连续第九年上调最低工资、2018 年以来实际涨幅达 173%，同时自 2027 年 1 月 1 日起法定标准周工时将由 48 小时分阶段降至 46 小时，并在 2030 年前在不降薪前提下逐步缩减至 40 小时。',
+    descEn: "On 7 Dec 2026, Mexican President Claudia Sheinbaum announced a consensus agreement reached through the National Minimum Wage Commission (CONASAMI) to raise the general minimum wage by 10.5% from 1 Jan 2027, from 315.04 to 348.12 pesos a day (10,588.65 pesos, or about US$534, per month), passing the threshold of two basic consumption baskets for the first time. In the Northern Border Free Zone, the minimum wage rises 5% to 462.91 pesos a day (14,080 pesos, or about US$710, per month), with matching adjustments across 61 occupational floors directly benefiting roughly 7.4 million workers. Reuters and Al Jazeera note this marks nine consecutive years of increases — a 173% real gain since 2018 — paired with the start of Mexico's phased workweek reduction from 48 to 46 hours on 1 Jan 2027 on the path to a 40-hour week by 2030 with no pay cut.",
+    sourceKey: 'reports',
+    tagKey: 'policy',
+  },
+  {
+    date: '2026-12-02',
+    titleZh: '宁夏 23 部门印发 17 条举措：治理欠薪延伸至环卫、家政、物流快递等非工程领域，2027 年起实施',
+    titleEn: "Ningxia's 23 departments issue 17 measures extending wage-arrears safeguards to sanitation, domestic work and delivery from 2027",
+    descZh: '2026 年 12 月 2 日中新网、宁夏日报报道，宁夏回族自治区人社厅联合发展改革委、公安厅、财政厅、住建厅、交通运输厅、农业农村厅等 23 个部门印发《关于做好非工程建设领域治理欠薪工作的若干措施》，推出五个方面 17 条措施，自 2027 年 1 月 1 日起实施。新规将市政服务、环卫保洁、园林绿化、特色种养加工、家政服务、交通物流快递等行业纳入常态化工资支付保障体系，明确“管行业、管资金、管项目必须管欠薪”及行业牵头部门与闭环风险台账，规定用人单位不得以结算审计、资金回笼慢或经营困难为由拖欠工资。政府购买环卫、市政养护、公交等服务项目的运营补贴按“县级为主、市级帮扶、自治区兜底”足额保障并纳入“三保”支出清单，承接企业须开设工资专用账户、推行社保卡与银行转账直发工资并严禁扣押工资卡；同时依托人社一体化系统建立分级预警，并强化支付令、优先执行与免经济状况核查的法律援助。',
+    descEn: "On 2 Dec 2026, China News Service and Ningxia Daily reported that Ningxia's human resources department, together with 23 agencies including development and reform, public security, finance, housing, transport and agriculture authorities, issued 17 measures across five areas extending construction-sector wage-arrears safeguards to non-construction industries, effective 1 Jan 2027. Municipal services, sanitation, landscaping, specialty farming and processing, domestic work, and logistics and express delivery are brought into a standing wage-protection framework. Lead regulators are assigned per sector with closed-loop risk ledgers, and employers cannot delay pay citing audit settlement, slow cash collection or business difficulties. Operating subsidies for government-purchased sanitation, municipal maintenance and public transit services are included in guaranteed 'Three Guarantees' fiscal budgets, contractors must open dedicated wage accounts for direct bank or social-security-card payment without withholding cards, and tiered early warnings, payment orders, priority court enforcement and means-test-exempt legal aid are expanded.",
+    sourceKey: 'gov',
+    tagKey: 'policy',
+  },
+  {
+    date: '2026-12-01',
+    titleZh: '四川、安徽、黑龙江 12 月 1 日起同步上调最低工资标准：第一档分别升至 2500 元、2450 元、2350 元',
+    titleEn: 'Sichuan, Anhui and Heilongjiang raise minimum wages on 1 Dec: top monthly tiers reach 2,500, 2,450 and 2,350 yuan',
+    descZh: '除重庆外，四川、安徽、黑龙江三省新调整的最低工资标准亦于 2026 年 12 月 1 日起同步施行。四川省政府《关于调整全省最低工资标准的通知》（川府规〔2026〕2号）将月最低工资调整为第一档 2500 元（非全日制小时 25 元）、第二档 2360 元（小时 24 元），有效期 3 年，并明确用人单位提供食宿不得计入抵扣；安徽省政府办公厅通知（皖政办秘〔2026〕46号）将全省四档月最低工资调整为 2450 元、2330 元、2220 元、2110 元（对应小时 24.5 元、23.5 元、22.5 元、21.5 元），合肥市区适用第一档 2450 元；黑龙江省政府《关于调整全省最低工资标准的通知》（黑政规〔2026〕2号）将三档月最低工资调整为 2350 元、2150 元、2050 元（对应小时 23 元、21 元、20 元），哈尔滨市区（呼兰、阿城、双城除外）与大庆市区执行第一档，并明确加班工资、中夜班及高温低温等特殊环境津贴和法定福利不计入最低工资底线。',
+    descEn: "Alongside Chongqing, Sichuan, Anhui and Heilongjiang put higher minimum wages into effect on 1 Dec 2026. Sichuan's notice (Chuan Fu Gui [2026] No. 2, valid for three years) sets two tiers at 2,500 yuan/month (25 yuan/hour part-time) and 2,360 yuan/month (24 yuan/hour), specifying that employer-provided meals and lodging cannot be deducted from the floor. Anhui's notice (Wan Zheng Ban Mi [2026] No. 46) sets four monthly tiers at 2,450, 2,330, 2,220 and 2,110 yuan (24.5, 23.5, 22.5 and 21.5 yuan/hour), with urban Hefei in the top tier. Heilongjiang's notice (Hei Zheng Gui [2026] No. 2) sets three monthly tiers at 2,350, 2,150 and 2,050 yuan (23, 21 and 20 yuan/hour), covering central Harbin and Daqing in the top tier, and reiterates that overtime pay, shift or extreme-environment allowances and statutory welfare benefits are excluded from the floor.",
+    sourceKey: 'gov',
+    tagKey: 'policy',
+  },
+  {
     date: '2026-12-01',
     titleZh: '重庆最低工资新标准 12 月 1 日起执行：两档分别上调至 2500 元、2360 元，覆盖新就业形态与超龄劳动者',
     titleEn: "Chongqing's new minimum wage takes effect on 1 Dec: top tier 2,500 yuan, covering gig and older workers",
