@@ -11,6 +11,33 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    date: '2026-12-10',
+    titleZh: '中央经济工作会议：深化欠薪与外包领域治理，做好新就业群体权益保障并提高劳动报酬比重',
+    titleEn: "Central Economic Work Conference sets 2027 labour priorities: curb wage arrears and outsourcing abuses, protect gig workers, lift labour's pay share",
+    descZh: '2026 年 12 月 9 日至 10 日，中央经济工作会议在北京举行，新华社 12 月 10 日全文受权发布会议公报。会议把实施扩大内需战略和就业优先战略摆在突出位置，要求强化就业优先政策，加强对人工智能就业影响的监测评估和有效应对，深入整治“内卷式”竞争并有效解决大企业拖欠中小企业账款问题。在“加强民生保障和促进共同富裕”部署中，会议明确提出构建就业友好型发展方式，实施稳岗扩容提质行动，着力稳定高校毕业生、农民工等重点群体就业，做好灵活就业人员和新就业群体权益保障，深化欠薪治理，加强外包领域治理；同时制定实施以高质量发展促进居民增收的政策措施，提高劳动报酬和居民收入“两个比重”。',
+    descEn: "Held in Beijing on 9–10 Dec 2026 with its official communiqué released by Xinhua on 10 Dec, China's Central Economic Work Conference placed domestic demand and an employment-first strategy at the forefront of 2027 economic policy. The meeting called for monitoring and responding to artificial intelligence's impact on jobs, curbing cut-throat 'involutionary' competition, and resolving large enterprises' overdue payments to small and medium-sized firms. Under livelihood protection and common prosperity, it directed authorities to build an employment-friendly growth model, protect flexible and platform gig workers, deepen enforcement against wage arrears, tighten regulation of labour outsourcing, and raise the shares of labour remuneration in primary distribution and household income in national distribution.",
+    sourceKey: 'reports',
+    tagKey: 'policy',
+  },
+  {
+    date: '2026-12-10',
+    titleZh: '韩国《劳动标准法》第 54 条修订 12 月 10 日生效：4 小时短工时及半天假可申请免除 30 分钟休息直接下班',
+    titleEn: "South Korea's revised Labor Standards Act takes effect 10 Dec: four-hour shifts and half-day leave takers may waive 30-minute break to leave early",
+    descZh: '2026 年 12 月 10 日，韩国修订后的《劳动标准法》第 54 条正式施行，韩国雇佣劳动部于 12 月 9 日发布实施说明。此前法律规定每日工作满 4 小时须在工作时间内安排至少 30 分钟休息（8 小时至少 1 小时），导致使用半天年假或排班 4 小时的劳动者实际上必须在岗位停留至少 4 小时 30 分钟。此次增设但书规定：当劳动者当日工作时间恰好为 4 小时且明确向用人单位提出不使用该休息时间时，可免除 30 分钟休息、连续工作 4 小时后直接下班，用于照护家庭或处理个人事务；适用对象包括 4 小时短时工及因半天年假、缩短工时或弹性工时当日工作 4 小时的员工。雇佣劳动部明确，用人单位不得未经劳动者主动请求单方面取消休息，建议通过书面或电子系统留痕，且 8 小时工作日至少 1 小时休息的规定维持不变。',
+    descEn: "On 10 Dec 2026, South Korea's amended Article 54 of the Labor Standards Act took effect, following implementation guidance from the Ministry of Employment and Labor on 9 Dec. Previously, employers had to provide at least a 30-minute break during a four-hour workday (and at least one hour for eight hours), forcing workers on four-hour shifts or half-day annual leave to stay at the workplace for at least four and a half hours. Under the new proviso, when daily working time is exactly four hours and the worker expressly requests not to use the break, the 30-minute rest may be waived so the employee can leave after four hours for childcare or personal matters. The rule covers four-hour part-timers as well as full-timers using half-day leave, reduced-hour or flexible-work schemes. Employers cannot unilaterally abolish breaks without an explicit worker request — which the ministry advises recording in writing or electronically — and the one-hour break for eight-hour days remains unchanged.",
+    sourceKey: 'gov',
+    tagKey: 'flex',
+  },
+  {
+    date: '2026-12-08',
+    titleZh: '人民日报海外版：内蒙古、西藏等 12 月起加入最低工资上调行列，年内全国已有 10 余省份上调',
+    titleEn: "People's Daily Overseas Edition: Inner Mongolia and Tibet join December minimum-wage hikes, bringing 2026 tally past 10 provinces",
+    descZh: '2026 年 12 月 8 日《人民日报海外版》刊文梳理近期多地最低工资调整进展，指出今年以来全国已有 10 余个省（区、市）完成最低工资标准上调，月标准涨幅多在 100 至 200 元之间。除重庆、四川、安徽、黑龙江外，内蒙古与西藏亦自 2026 年 12 月 1 日起执行新标准：内蒙古（内政办发〔2026〕48 号）将一、二、三类地区月最低工资分别由 2380 元、2310 元、2250 元提高至 2500 元、2430 元、2360 元（小时标准调至 24.7 元、24 元、23.3 元，平均增幅 5.1%）；西藏人社厅 12 月 2 日印发通知将月最低工资由 2360 元调至 2520 元、小时由 23 元调至 25 元。报道重申，最低工资不包含加班工资及中夜班、高温低温等特殊津贴和法定福利，用人单位不得以加班费冲抵最低工资，且超龄劳动者与新就业形态劳动者正逐步纳入底线保障。',
+    descEn: "On 8 Dec 2026, People's Daily Overseas Edition reported that more than 10 Chinese provinces, autonomous regions and municipalities have raised minimum wages so far this year, typically adding 100 to 200 yuan per month. Alongside Chongqing, Sichuan, Anhui and Heilongjiang, Inner Mongolia and Tibet also put higher floors into effect on 1 Dec 2026: Inner Mongolia (Nei Zheng Ban Fa [2026] No. 48) lifted its three monthly tiers from 2,380, 2,310 and 2,250 yuan to 2,500, 2,430 and 2,360 yuan (24.7, 24 and 23.3 yuan/hour, averaging 5.1%), while Tibet's human resources department announced on 2 Dec an increase from 2,360 to 2,520 yuan per month (and 23 to 25 yuan/hour). The report reiterates that overtime pay, night-shift or extreme-weather allowances and statutory welfare cannot be counted toward minimum wage floors, while older workers and platform gig workers are progressively being brought under coverage.",
+    sourceKey: 'reports',
+    tagKey: 'policy',
+  },
+  {
     date: '2026-12-07',
     titleZh: '墨西哥宣布 2027 年最低工资上调 10.5% 至月均 10588.65 比索，同步启动周工时 48 降至 46 小时',
     titleEn: "Mexico announces 10.5% minimum-wage hike for 2027 alongside first cut in workweek from 48 to 46 hours",
