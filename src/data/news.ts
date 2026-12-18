@@ -11,6 +11,42 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    date: '2026-12-16',
+    titleZh: '巴西“5×2”工时改革第一阶段 12 月 16 日正式生效：联邦最高法院驳回延期请求，周工时降至 42 小时、时薪除数调至 210',
+    titleEn: "Brazil's 5x2 workweek phase one takes effect 16 Dec after Supreme Court rejects delay: 42-hour cap, hourly divisor cut to 210",
+    descZh: '2026 年 12 月 16 日，巴西第 141/2026 号宪法修正案（配套第 13.173/2026 号总统令及劳动与就业部第 2.041/2026 号法令）第一阶段正式生效。此前全国工业联合会（CNI）与商业联合会（CNC）请求推迟实施、总检察院亦曾建议延长过渡期，巴西联邦最高法院（STF）虚拟全会于 12 月 15 日形成多数票驳回延期请求，维持 12 月 16 日生效时间表。即日起巴西法定周工时上限由 44 小时降至 42 小时并保障每周两天连续 24 小时带薪休息（其中一天原则上为周日），不得降低薪酬；月薪折算时薪及加班费的除数由 220 降至 210（2027 年 12 月 16 日降至 40 小时后除数调为 200），使加班小时报酬同步提高。依 STF 裁定，12 月 15 日前未达成集体协议的企业在一年过渡期内（至 2027 年 12 月 15 日）可将 42 小时按每日最高 8 小时 24 分钟分配至 5 天，超出 8 小时的 24 分钟暂不计加班费；劳动监察同步启动 90 天“双次访问”指导期。巴西劳动部统计全国 36878 份现行集体协议中已有 19634 份（53.24%）完成适配，预计直接惠及约 1480 万名原“6×1”排班劳动者。（来源：G1、巴西通讯社 Agência Brasil、圣保罗页报）',
+    descEn: "On 16 Dec 2026, phase one of Brazil's Constitutional Amendment No. 141/2026 (regulated by Decree No. 13,173 and Ministry of Labour Ordinance No. 2,041) officially took effect after the Supreme Federal Court (STF) voted by majority in virtual plenary on 15 Dec to reject postponement bids by employer confederations CNI and CNC. The statutory weekly work cap drops from 44 to 42 hours with two paid 24-hour rest days per week (one preferably Sunday) and no pay cut, ahead of the final drop to 40 hours on 16 Dec 2027. The payroll divisor falls from 220 to 210 (and to 200 in Dec 2027), lifting hourly and overtime pay rates. Under the STF ruling, employers without a collective agreement by 15 Dec may spread the 42 hours across five days of up to 8 hours 24 minutes without overtime on the extra 24 minutes during the one-year transition through 15 Dec 2027, paired with a 90-day advisory 'double-visit' inspection window. The Ministry of Labour reported that 19,634 of 36,878 active collective agreements (53.24%) had already aligned, as roughly 14.8 million workers transition off 6x1 schedules. (Sources: G1, Agência Brasil, Folha de S.Paulo)",
+    sourceKey: 'reports',
+    tagKey: 'weekend',
+  },
+  {
+    date: '2026-12-14',
+    titleZh: '中国劳动保障报：全国 31 省份第一档月最低工资全部迈过 2000 元大关，试用期与病假、加班基数等 5 项权益同步联动',
+    titleEn: "All 31 Chinese provinces' top-tier monthly minimum wages pass 2,000 yuan, lifting five linked statutory pay baselines",
+    descZh: '2026 年 12 月 14 日，辽宁省人社厅官网转发《中国劳动保障报》梳理指出，随着 12 月起多个省份集中上调标准，截至 2026 年 12 月全国 31 个省份第一档月最低工资标准已全部超过 2000 元，上海以 2740 元居首，北京（2540 元）、天津（2510 元）紧随其后。报道明确与最低工资直接挂钩的 5 项法定劳动权益：一是试用期工资不得低于当地最低工资标准；二是医疗期内病假工资不得低于当地最低工资标准的 80%；三是劳务派遣被退回无工作期间，派遣单位须按不低于所在地最低工资标准按月支付报酬；四是最低工资不包含加班费，执行最低工资标准员工的加班费计算基数随之上调；五是多地已建立联动机制，将失业保险金标准提高至最低工资标准的 90%。报道同时援引四川官方通知重申，“包吃包住”属于福利而非工资，用人单位不得以提供食宿为由将工资压低至最低工资线以下。',
+    descEn: "On 14 Dec 2026, China Labour and Social Security News (republished by Liaoning's human resources department) reported that following December's round of provincial adjustments, all 31 mainland Chinese provinces now have top-tier monthly minimum wages above 2,000 yuan, led by Shanghai (2,740 yuan), Beijing (2,540 yuan) and Tianjin (2,510 yuan). The report highlighted five statutory entitlements directly tied to the floor: probation pay may not fall below the local minimum wage; sick-leave pay may not drop below 80% of it; idle dispatched workers returned to an agency must receive at least the local minimum wage monthly; minimum wages exclude overtime pay, lifting the overtime calculation base for floor-wage staff; and multiple provinces link unemployment benefits to 90% of the minimum wage. Citing Sichuan's notice, it also reiterated that employer-provided meals and lodging are welfare benefits and cannot be deducted to pay below the statutory floor.",
+    sourceKey: 'reports',
+    tagKey: 'policy',
+  },
+  {
+    date: '2026-12-14',
+    titleZh: '湖南省总工会发出防范欠薪监督提示函：严禁以年底结算拖延发薪，法定节假日加班不得以补休替代',
+    titleEn: "Hunan federation of trade unions issues anti-wage-arrears notice: bans year-end pay delays and comp-time substitutes for statutory holidays",
+    descZh: '2026 年 12 月 14 日《三湘都市报》报道，湖南省总工会劳动法律监督委员会近日对接全省 2026 年治理欠薪冬季行动，发出《关于防范欠薪行为的工会劳动法律监督提示函》，重点保障农民工与新就业形态劳动者权益。《提示函》严禁以工程款未结、年终统一结算等理由拖延发薪，明确工资须以法定货币至少每月支付一次，遇节假日或休息日提前至最近工作日发放，离职时一次性结清；劳动者依法享受年休假、探亲假、婚假、丧假期间照常发薪，安排加班须足额支付加班工资且法定节假日加班不得以补休替代。文件重申湖南三档月最低工资（2200 元、2000 元、1800 元，小时 22 元、20 元、18 元）不含加班工资、特殊津贴与法定福利，计件与提成用工亦不得低于底线；要求平台企业与新就业形态劳动者订立书面协议并公示劳动定额、抽成比例与结算周期，严禁以劳务外包掩盖实质用工、转嫁发薪责任，并畅通 12351 工会热线与 12333 维权通道。',
+    descEn: "Reported by Sanxiang City Express on 14 Dec 2026, the Labour Legal Supervision Committee of the Hunan Provincial Federation of Trade Unions issued a legal supervision notice aligned with the province's 2026 winter campaign against wage arrears, prioritizing migrant and gig workers. It bars employers from delaying wages on pretexts such as unsettled project bills or year-end lump-sum settlement, requiring monthly payment in legal tender (brought forward before holidays or rest days) and full settlement on departure. Workers on statutory annual, home-visit, marriage or bereavement leave must be paid normally, overtime must be compensated in full, and overtime on statutory public holidays cannot be replaced with compensatory time off. The notice reiterates that Hunan's three monthly minimum-wage tiers (2,200, 2,000 and 1,800 yuan) exclude overtime and special allowances, requires platform companies to sign written agreements disclosing quotas, commission rates and pay cycles, bars sham labour outsourcing to evade pay liability, and highlights the 12351 union hotline and 12333 channels.",
+    sourceKey: 'reports',
+    tagKey: 'policy',
+  },
+  {
+    date: '2026-12-11',
+    titleZh: '卢森堡政府批准工时与休假改革法案草案：允许通过集体协议推行“四天工作制”（4×10 小时），并扩大照护与家庭假',
+    titleEn: "Luxembourg cabinet approves bills enabling a collective-agreement four-day workweek (4x10h), expanded family leave and platform-worker protections",
+    descZh: '2026 年 12 月 11 日，卢森堡政府理事会（Conseil de gouvernement）正式批准三项劳动立法草案（卢森堡政府官网 12 月 11 日公报及 L\'essentiel、Les Frontaliers 等报道）。《工作时间组织法》草案拟修订《劳动法》L. 123-1 等条款，允许经集体劳动协议或跨行业社会对话协议约定，将每周正常工时（40 小时）分配至 4 个工作日（即“四天工作制”），并在周休息时间、工间休息及兼职排班方面提供更大弹性，但明确不可由雇主单方面强制实施。《特别与特别事由休假法》草案及大公国条例聚焦工作与生活平衡：扩大照护假适用至不限同住的指定亲属、更新重病子女家庭事由假清单、完善产假与语言假，并为遭遇晚期流产、死产或早产夭折的父母增设 5 天特别假。同日政府还批准旨在转化欧盟《平台工作指令》（(EU) 2024/2831）的法案草案，引入平台用工劳动关系法律推定及算法管理规范。上述法案已进入议会立法程序。',
+    descEn: "On 11 Dec 2026, Luxembourg's Government Council approved three labour reform bills (per the official gouvernement.lu communiqué and L'essentiel/Les Frontaliers). The working-time organisation bill amends Labour Code provisions (including Articles L. 123-1 and L. 211-7) to allow spreading normal weekly hours (40h) over four days — a four-day workweek model — alongside greater flexibility on weekly rest, breaks and part-time schedules, strictly through collective bargaining agreements or interprofessional social-dialogue accords rather than unilateral employer action. A second bill and Grand-Ducal decree reform special leaves to strengthen work-life balance: extending carer's leave to designated non-cohabiting relatives, updating the list of severe childhood illnesses qualifying for family leave, upgrading maternity and language leaves, and adding five days of extraordinary leave for both parents after late miscarriage, stillbirth or neonatal death. The cabinet also approved a bill transposing the EU Platform Work Directive (2024/2831), introducing a legal presumption of employment and rules on algorithmic management.",
+    sourceKey: 'gov',
+    tagKey: '4day',
+  },
+  {
     date: '2026-12-10',
     titleZh: '中央经济工作会议：深化欠薪与外包领域治理，做好新就业群体权益保障并提高劳动报酬比重',
     titleEn: "Central Economic Work Conference sets 2027 labour priorities: curb wage arrears and outsourcing abuses, protect gig workers, lift labour's pay share",
